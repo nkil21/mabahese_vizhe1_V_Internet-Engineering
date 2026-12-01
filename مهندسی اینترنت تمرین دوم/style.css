@@ -1,0 +1,831 @@
+/* ==========================================================
+   دانشگاه آزاد اسلامی بیرجند
+   ========================================================== */
+
+:root {
+    --paper: #fbf7f2;
+    --paper-2: #f2eae0;
+    --ink: #221a16;
+    --ink-soft: #4c3d35;
+    --muted: #7d6a5f;
+    --line: #e4d8cb;
+    --line-strong: #cab9a6;
+    --wine: #7c1f2c;
+    --wine-dark: #611620;
+    --ochre: #b07a2c;
+    --dark: #251614;
+    --radius: 3px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Noto Naskh Arabic", Vazirmatn, Tahoma, serif;
+    background-color: var(--paper);
+    color: var(--ink);
+    line-height: 2.05;
+    font-size: 16.5px;
+}
+
+.wrap {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 22px;
+}
+
+/* ================= نوار بالای صفحه ================= */
+
+.topbar {
+    background-color: var(--dark);
+    color: #e7d9cc;
+    font-size: 12.5px;
+    padding: 7px 0;
+}
+
+.topbar-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.topbar-meta {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.topbar-meta a {
+    color: #e7d9cc;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(231, 217, 204, 0.4);
+}
+
+.topbar-meta a:hover {
+    color: #fff;
+    border-bottom-color: #fff;
+}
+
+.topbar .dot {
+    opacity: 0.5;
+}
+
+/* ================= هدر ================= */
+
+header.site-header {
+    background-color: var(--paper);
+    border-bottom: 1px solid var(--line-strong);
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    min-height: 78px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: var(--ink);
+}
+
+.brand-mark {
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    background-color: var(--wine);
+    color: #fff;
+    border-radius: var(--radius);
+    font-family: "Lalezar", Tahoma, sans-serif;
+    font-size: 22px;
+    line-height: 1;
+    padding-top: 4px;
+}
+
+.brand-text strong {
+    display: block;
+    font-size: 16px;
+    line-height: 1.55;
+}
+
+.brand-text small {
+    display: block;
+    font-size: 12.5px;
+    color: var(--muted);
+}
+
+nav.main-nav {
+    display: flex;
+    align-items: stretch;
+    gap: 26px;
+    flex-wrap: wrap;
+}
+
+nav.main-nav a {
+    color: var(--ink-soft);
+    text-decoration: none;
+    font-size: 15px;
+    padding: 26px 0 22px;
+    border-bottom: 3px solid transparent;
+    transition: color 0.18s, border-color 0.18s;
+}
+
+nav.main-nav a:hover {
+    color: var(--wine);
+}
+
+nav.main-nav a.active {
+    color: var(--wine);
+    border-bottom-color: var(--wine);
+    font-weight: 700;
+}
+
+/* ================= بخش معرفی بالای صفحه ================= */
+
+.hero {
+    background-color: var(--paper-2);
+    border-bottom: 1px solid var(--line);
+    padding: 66px 0 58px;
+}
+
+.page-head {
+    background-color: var(--paper-2);
+    border-bottom: 1px solid var(--line);
+    padding: 44px 0 38px;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.55fr 0.85fr;
+    gap: 48px;
+    align-items: start;
+}
+
+.kicker {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 14px;
+    font-size: 13px;
+    color: var(--wine);
+}
+
+.kicker::before {
+    content: "";
+    width: 26px;
+    height: 2px;
+    background-color: var(--ochre);
+    flex: 0 0 auto;
+}
+
+h1 {
+    font-family: "Lalezar", Tahoma, sans-serif;
+    font-size: clamp(28px, 4vw, 46px);
+    line-height: 1.55;
+    letter-spacing: 0;
+    margin: 0 0 16px;
+    color: var(--ink);
+}
+
+p.lead {
+    margin: 0 0 26px;
+    color: var(--ink-soft);
+    max-width: 58ch;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+/* ================= کارت «در یک نگاه» ================= */
+
+.facts {
+    background-color: #fff;
+    border: 1px solid var(--line-strong);
+    border-top: 4px solid var(--ochre);
+    border-radius: var(--radius);
+    padding: 22px 24px 12px;
+}
+
+.facts-title {
+    font-family: "Lalezar", Tahoma, sans-serif;
+    font-size: 19px;
+    margin: 0 0 10px;
+    color: var(--ink);
+}
+
+.facts dl {
+    margin: 0;
+}
+
+.facts dl div {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px dotted var(--line-strong);
+    font-size: 14.5px;
+}
+
+.facts dl div:last-child {
+    border-bottom: none;
+}
+
+.facts dt {
+    color: var(--muted);
+}
+
+.facts dd {
+    margin: 0;
+    font-weight: 700;
+    color: var(--ink);
+}
+
+/* ================= دکمه‌ها ================= */
+
+.btn {
+    display: inline-block;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 11px 28px;
+    border: 1px solid transparent;
+    border-radius: 2px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.18s, color 0.18s, border-color 0.18s;
+}
+
+.btn-primary {
+    background-color: var(--wine);
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: var(--wine-dark);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--ink);
+    border-color: var(--line-strong);
+}
+
+.btn-outline:hover {
+    border-color: var(--wine);
+    color: var(--wine);
+}
+
+.btn-muted {
+    background-color: var(--paper-2);
+    color: var(--ink-soft);
+    border-color: var(--line);
+}
+
+.btn-muted:hover {
+    background-color: #eae0d4;
+}
+
+.btn-light {
+    background-color: #fff;
+    color: var(--wine);
+}
+
+.btn-light:hover {
+    background-color: #f6e9e6;
+}
+
+/* ================= ساختار عمومی ================= */
+
+.section {
+    padding: 58px 0;
+}
+
+.section.tinted {
+    background-color: var(--paper-2);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+}
+
+.sec-head {
+    margin-bottom: 22px;
+}
+
+.sec-head .num {
+    display: block;
+    font-family: "Lalezar", Tahoma, sans-serif;
+    font-size: 14px;
+    color: var(--ochre);
+    letter-spacing: 1px;
+    margin-bottom: 2px;
+}
+
+.sec-head .num.light {
+    color: #e8c79a;
+}
+
+h2 {
+    font-family: "Lalezar", Tahoma, sans-serif;
+    font-size: 25px;
+    line-height: 1.6;
+    color: var(--ink);
+    margin: 0 0 12px;
+}
+
+.sec-note {
+    margin: 0;
+    color: var(--muted);
+    font-size: 15px;
+    max-width: 62ch;
+}
+
+p {
+    margin: 0 0 14px;
+}
+
+main {
+    padding-bottom: 20px;
+}
+
+.two-col {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 44px;
+    align-items: start;
+}
+
+.panel {
+    background-color: #fff;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    padding: 26px 28px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+    gap: 16px;
+}
+
+.card {
+    background-color: #fff;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    padding: 22px 24px;
+    transition: border-color 0.18s, background-color 0.18s;
+}
+
+.card:hover {
+    border-color: var(--wine);
+    background-color: #fffdfa;
+}
+
+.card .tag {
+    display: inline-block;
+    font-family: "Lalezar", Tahoma, sans-serif;
+    font-size: 13px;
+    color: var(--ochre);
+    border-bottom: 1px solid var(--line-strong);
+    padding-bottom: 2px;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    font-family: "Lalezar", Tahoma, sans-serif;
+    font-size: 19px;
+    margin: 0 0 4px;
+    color: var(--ink);
+}
+
+.card p {
+    margin: 0;
+    font-size: 14.5px;
+    color: var(--muted);
+    line-height: 1.95;
+}
+
+.card a {
+    color: var(--wine);
+}
+
+/* ================= نوار دعوت به ثبت‌نام ================= */
+
+.cta-band {
+    background-color: var(--wine);
+    color: #f7ecea;
+    border-radius: var(--radius);
+    padding: 34px 38px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 26px;
+    flex-wrap: wrap;
+}
+
+.cta-band h2 {
+    color: #fff;
+    margin-bottom: 6px;
+}
+
+.cta-band p {
+    margin: 0;
+    color: #f0dcd8;
+    font-size: 15px;
+}
+
+/* ================= لیست‌های خط‌دار ================= */
+
+.rule-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.rule-list li {
+    padding: 11px 0 11px 0;
+    border-bottom: 1px dashed var(--line-strong);
+    font-size: 15px;
+    color: var(--ink-soft);
+}
+
+.rule-list li:last-child {
+    border-bottom: none;
+}
+
+.rule-list li::before {
+    content: "—";
+    color: var(--ochre);
+    margin-left: 10px;
+}
+
+/* ================= فرم ================= */
+
+.form-layout {
+    display: grid;
+    grid-template-columns: 1.55fr 1fr;
+    gap: 34px;
+    align-items: start;
+}
+
+.sheet {
+    background-color: #fff;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    padding: 28px 30px;
+}
+
+.note {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    background-color: #faf2e8;
+    border-right: 4px solid var(--ochre);
+    padding: 12px 16px;
+    font-size: 14px;
+    color: var(--ink-soft);
+    margin: 0 0 26px;
+}
+
+fieldset {
+    border: 1px solid var(--line);
+    border-radius: 2px;
+    padding: 18px 20px 8px;
+    margin: 0 0 24px;
+}
+
+legend {
+    font-family: "Lalezar", Tahoma, sans-serif;
+    font-size: 16px;
+    color: var(--wine);
+    padding: 0 8px;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px 18px;
+}
+
+.field {
+    margin-bottom: 16px;
+}
+
+.field label,
+.field .label {
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--ink-soft);
+    margin-bottom: 6px;
+}
+
+.req {
+    color: var(--wine);
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="date"],
+select {
+    width: 100%;
+    font-family: inherit;
+    font-size: 15.5px;
+    color: var(--ink);
+    background-color: var(--paper);
+    border: 1px solid var(--line-strong);
+    border-radius: 2px;
+    padding: 9px 14px;
+    transition: border-color 0.18s, box-shadow 0.18s, background-color 0.18s;
+}
+
+input[type="text"]:hover,
+input[type="tel"]:hover,
+input[type="date"]:hover,
+select:hover {
+    border-color: var(--ink-soft);
+}
+
+input[type="text"]:focus,
+input[type="tel"]:focus,
+input[type="date"]:focus,
+select:focus {
+    outline: none;
+    background-color: #fff;
+    border-color: var(--wine);
+    box-shadow: inset 0 0 0 1px var(--wine);
+}
+
+input::placeholder {
+    color: #a2917f;
+}
+
+input[dir="ltr"] {
+    text-align: left;
+    letter-spacing: 1px;
+}
+
+select {
+    appearance: none;
+    background-image:
+        linear-gradient(45deg, transparent 50%, var(--wine) 50%),
+        linear-gradient(135deg, var(--wine) 50%, transparent 50%);
+    background-position: calc(0% + 19px) calc(50% + 2px), calc(0% + 25px) calc(50% + 2px);
+    background-size: 6px 6px, 6px 6px;
+    background-repeat: no-repeat;
+    padding-left: 40px;
+}
+
+.hint {
+    display: block;
+    margin-top: 5px;
+    font-size: 12.5px;
+    color: var(--muted);
+}
+
+.radio {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+    padding-top: 4px;
+}
+
+.radio label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 15px;
+    font-weight: 400;
+    margin: 0;
+    cursor: pointer;
+    color: var(--ink);
+}
+
+input[type="radio"] {
+    accent-color: var(--wine);
+    width: 16px;
+    height: 16px;
+    margin: 0;
+}
+
+input[type="file"] {
+    width: 100%;
+    font-family: inherit;
+    font-size: 13.5px;
+    color: var(--ink-soft);
+    background-color: var(--paper-2);
+    border: 1px dashed var(--line-strong);
+    border-radius: 2px;
+    padding: 14px;
+}
+
+input[type="file"]:hover {
+    border-color: var(--wine);
+}
+
+input[type="file"]::file-selector-button {
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    color: #fff;
+    background-color: var(--wine);
+    border: none;
+    border-radius: 2px;
+    padding: 8px 16px;
+    margin-left: 12px;
+    cursor: pointer;
+}
+
+input[type="file"]::file-selector-button:hover {
+    background-color: var(--wine-dark);
+}
+
+.form-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    align-items: center;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+}
+
+/* ================= ستون راهنما ================= */
+
+.step-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.step-list li {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 14px;
+    padding: 13px 0;
+    border-bottom: 1px dotted var(--line-strong);
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.95;
+}
+
+.step-list li:last-child {
+    border-bottom: none;
+}
+
+.step-list .num {
+    font-family: "Lalezar", Tahoma, sans-serif;
+    font-size: 20px;
+    line-height: 1.2;
+    color: var(--ochre);
+}
+
+.step-list strong {
+    display: block;
+    color: var(--ink);
+    font-size: 14.5px;
+    font-family: "Noto Naskh Arabic", Tahoma, serif;
+}
+
+.aside-back {
+    margin: 22px 0 0;
+}
+
+/* ================= فوتر ================= */
+
+footer.site-footer {
+    background-color: var(--dark);
+    color: #d5c4b8;
+    margin-top: 40px;
+    padding-top: 44px;
+    font-size: 14px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 32px;
+    padding-bottom: 34px;
+}
+
+footer.site-footer h3 {
+    font-family: "Lalezar", Tahoma, sans-serif;
+    font-size: 18px;
+    color: #fff;
+    margin: 0 0 10px;
+}
+
+footer.site-footer p {
+    margin: 0 0 8px;
+    line-height: 1.95;
+}
+
+footer.site-footer a {
+    color: #d5c4b8;
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+}
+
+footer.site-footer a:hover {
+    color: #fff;
+    border-bottom-color: rgba(255, 255, 255, 0.5);
+}
+
+.footer-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 6px;
+}
+
+.phone {
+    letter-spacing: 1px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.13);
+    padding: 16px 0 18px;
+    font-size: 12.5px;
+    color: #a5948a;
+    text-align: center;
+}
+
+/* ================= واکنش‌گرا ================= */
+
+@media (max-width: 940px) {
+    .hero-grid,
+    .two-col,
+    .form-layout,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 46px 0 40px;
+    }
+
+    .two-col {
+        gap: 28px;
+    }
+}
+
+@media (max-width: 640px) {
+    body {
+        font-size: 15.5px;
+    }
+
+    .topbar-inner {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .header-inner {
+        justify-content: center;
+        padding-bottom: 4px;
+        min-height: 0;
+    }
+
+    nav.main-nav {
+        justify-content: center;
+        gap: 18px;
+        width: 100%;
+    }
+
+    nav.main-nav a {
+        padding: 8px 0 10px;
+        font-size: 14px;
+    }
+
+    .grid-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .sheet,
+    .panel {
+        padding: 20px;
+    }
+
+    .cta-band {
+        padding: 26px 22px;
+    }
+
+    .section {
+        padding: 40px 0;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+}
